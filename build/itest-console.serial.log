@@ -1,0 +1,311 @@
+
+
+VADOS IMPERIAL SYSTEM
+GALACTIC EMPIRE COMPUTER DIVISION
+
+[    0.000] [ OK ] BOOTLOADER INITIALIZED: Limine 9.6.7, firmware BIOS, base revision 3 accepted
+[    0.000] [ OK ] KERNEL LOADED: VADOS 0.9.0 "Executor" at virt 0xffffffff80000000 phys 0x000000001fd72000 (620 KiB)line: console
+[    0.000] [ OK ] FRAMEBUFFER INITIALIZED: 1280x800, 32 bpp, pitch 5120
+[    0.000] [ OK ] SERIAL LOGGING ONLINE: COM1 115200 8N1 (loopback self-test passed)
+[    0.000] [ OK ] PMM: 508 MiB usable in 17 regions, bitmap allocator online
+[    0.000] [ OK ] GDT loaded: kernel/user segments and TSS (3 IST stacks) active
+[    0.000] [ OK ] IDT loaded: 256 vectors, syscall gate 0x80 (DPL3), IST for #DF/NMI/#MC
+[    0.000] [ OK ] PIC remapped to vectors 32-47; interrupt dispatcher online
+[    0.000] [ OK ] CPU: QEMU TCG CPU version 2.5+ (AuthenticAMD) family 6 model 6
+[    0.000] [INFO] CPU: NX=on SMEP=on SMAP=on APIC=yes hypervisor=yes
+[    0.000] [ OK ] VMM: kernel page tables active (PML4 at 0x0000000000056000, W^X kernel image, NX direct map)
+[    0.000] [ OK ] HEAP: slab allocator ready (8 size classes, 16-2048 bytes) + page allocator
+[    0.000] [ OK ] CONSOLE: Imperial terminal online (157x41 characters, tty0 mirrored to COM1)
+[    0.000] [ OK ] SCHED: round-robin scheduler initialised (10 ms time slice)
+[    0.000] [ OK ] TIMER: PIT channel 0 at 1000 Hz (divisor 1193) on IRQ 0
+[    0.052] [INFO] CPU: TSC runs at ~3050 MHz
+[    0.053] [ OK ] KEYBOARD: PS/2 keyboard online (scan code set 1, IRQ 1)
+[    0.055] [ OK ] MOUSE: PS/2 mouse online (IRQ 12)
+[    0.057] [ OK ] ACPI: revision 0 tables (OEM 'BOCHS '), 1 CPU(s) in MADT, S5 available
+[    0.058] [ OK ] ARCHIVES: mounted ramfs filesystem at /
+[    0.061] [ OK ] ARCHIVES: mounted devfs filesystem at /dev
+[    0.061] [INFO] INITRD: module /boot/initrd.tar (634880 bytes)
+[    0.066] [ OK ] INITRD: unpacked 17 files and 4 directories into /
+[    0.068] [ OK ] PCI: 6 device(s) enumerated
+[    0.069] [INFO] PCI: 00:00.0 8086:1237 Host bridge (Intel)
+[    0.069] [INFO] PCI: 00:01.0 8086:7000 ISA bridge (Intel)
+[    0.070] [INFO] PCI: 00:01.1 8086:7010 IDE controller (Intel)
+[    0.071] [INFO] PCI: 00:01.3 8086:7113 System bridge (Intel)
+[    0.072] [INFO] PCI: 00:02.0 1234:1111 VGA display controller (QEMU/Bochs)
+[    0.073] [INFO] PCI: 00:03.0 10ec:8139 Ethernet controller (Realtek)
+[    0.074] [ OK ] ATA: hda 'QEMU HARDDISK' 64 MiB (LBA48, PIO)
+[    0.446] [ OK ] ARCHIVES: mounted fat32 filesystem at /disk
+[    0.448] [ OK ] FAT32: volume 'VADOSDATA' on hda: 129022 clusters of 512 bytes, 129018 free (62 MiB)
+[    0.449] [ OK ] AUDIO: PC speaker driver ready (sound effects disabled by default)
+[    0.450] [INFO] RTL8139 at I/O 0xc000 IRQ 11
+[    0.451] [ OK ] NETWORK INTERFACE eth0 ONLINE (rtl8139, MAC 52:54:00:12:34:56)
+[    0.452] [INFO] DROID: probe-droid activated (pid 5)
+[    0.453] [INFO] DROID: sentry-droid activated (pid 6)
+[    0.453] [ OK ] WELCOME TO THE DARK SIDE.
+[    0.454] [ OK ] SCHED: multitasking engaged; boot context is now the idle task
+
+[31m  ==============================================================[0m
+[97m   VADOS IMPERIAL COMMAND INTERFACE[0m   [90m//[0m  tty0
+[31m  ==============================================================[0m
+[36mIMPERIAL COMMAND SYSTEM ONLINE.
+All personnel: report anomalies to the Imperial Alerts console.
+[0mType [97mhelp[0m for commands. [31mWELCOME TO THE DARK SIDE.[0m
+
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > [    0.471] [ OK ] DHCP LEASE ACQUIRED: 10.0.2.15/24 gateway 10.0.2.2 dns 10.0.2.3 (lease 86400s)
+[    0.471] [ OK ] ALERT Galactic Network: Link established: 10.0.2.15
+help
+
+[31m IMPERIAL COMMAND INTERFACE[0m
+
+[97m SYSTEM:[0m
+   [31mabout     [0m VADOS identity and architecture summary
+   [31mversion   [0m kernel version and build
+   [31muname     [0m system name
+   [31mcpuinfo   [0m processor identification and protection features
+   [31mmeminfo   [0m Imperial Core Monitor: memory statistics
+   [31muptime    [0m time since boot and scheduler load
+   [31mdate      [0m real-time clock
+   [31mdmesg     [0m kernel log (last n records)
+   [31malerts    [0m Imperial Alerts notifications
+   [31mlspci     [0m PCI devices
+   [31mlsblk     [0m storage devices
+   [31mirqstat   [0m interrupt and system call counters
+   [31mfbinfo    [0m framebuffer mode
+   [31mtheme     [0m switch the colour theme (Vader Mode)
+   [31mbeep      [0m PC speaker tone / startup signature
+   [31mselftest  [0m run the in-kernel diagnostic test suite
+
+[97m FILESYSTEM:[0m
+   [31mls        [0m list directory contents
+   [31mcd        [0m change directory
+   [31mpwd       [0m print working directory
+   [31mmkdir     [0m create directories
+   [31mtouch     [0m create empty files
+   [31mcat       [0m print files
+   [31mrm        [0m delete files or empty directories
+   [31mrmdir     [0m remove an empty directory
+   [31mcp        [0m copy a file
+   [31mmv        [0m move/rename a file
+   [31mstat      [0m file metadata
+   [31mdf        [0m mounted filesystems and capacity
+   [31mhexdump   [0m hex dump of a file
+   [31mwrite     [0m append a line of text to a file
+   [31msync      [0m flush filesystem caches to disk
+
+[97m PROCESS CONTROL:[0m
+   [31mps        [0m Fleet Operations: process table
+   [31mkill      [0m terminate processes
+   [31mrun       [0m start a ring-3 program from /bin
+   [31msched     [0m scheduler statistics
+   [31mdroid     [0m Droid Control: kernel services
+   [31msleep     [0m pause the shell
+
+[97m NETWORK:[0m
+   [31mifconfig  [0m network interface status
+   [31mping      [0m ICMP echo to a host
+   [31marp       [0m show the ARP cache
+   [31mdns       [0m resolve a name via DNS
+   [31mdhcp      [0m request a new DHCP lease
+   [31mhttp      [0m HTTP GET over TCP
+   [31mnetstat   [0m TCP connections
+
+[97m UTILITY:[0m
+   [31mhelp      [0m list commands or describe one
+   [31mclear     [0m clear the terminal
+   [31mecho      [0m print text (use > file to write files)
+   [31mhistory   [0m command history
+   [31mgui       [0m start/show the Imperial Command Center; 'gui windows' lists windows
+   [31mexit      [0m close this terminal window
+   [31mreboot    [0m restart the system
+   [31mshutdown  [0m power off (ACPI S5)
+
+ Programs in /bin run in ring 3: hello, sysinfo, fileio, ls, cat, memtest, ...
+ Redirect output with > or >>, run in the background with &. 'help <cmd>' for usage.
+
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > about
+
+[31m   /\[0m   [97mVADOS 0.9.0 "Executor"[0m
+[31m  /  \[0m  Galactic Empire - Dark Side Edition
+[31m /_||_\[0m An independent operating system written from scratch for x86_64.
+
+  Kernel      monolithic, preemptive, higher-half, C + x86_64 assembly
+  Boot        Limine 9.6.7 via BIOS
+  Subsystems  PMM/VMM/heap, round-robin scheduler, ring-3 processes, INT 0x80 syscalls,
+              VFS (ramfs, devfs, FAT32), PS/2, ATA, RTL8139 + TCP/IP, Imperial GUI
+  Disclaimer  Star Wars-inspired fan project; not affiliated with Lucasfilm or Disney.
+
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > version
+VADOS 0.9.0 "Executor" (Galactic Empire - Dark Side Edition) x86_64, built Dec 12 2026 13:02:07
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > meminfo
+[31m//[0m [97mIMPERIAL CORE MONITOR - MEMORY[0m
+  Physical  [90m[[0m[31m[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m-[90m][0m 1%
+            used 5.7 MiB of 508.1 MiB, free 502.3 MiB (128613 frames of 4 KiB)
+            allocations 1495, frees 18, failed 0
+  Kernel heap  4.5 MiB in use, 4.7 MiB mapped, 81 live objects, 10 slab pages
+               109 allocations, 28 frees, 0 failed, integrity check: [32mPASS[0m
+  Reserved     12.0 GiB (firmware, ACPI, MMIO, framebuffer, bootloader)
+  (meminfo -v shows the physical memory map)
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > cpuinfo
+[31m//[0m [97mIMPERIAL PROCESSOR REPORT[0m
+  Model        QEMU TCG CPU version 2.5+
+  Vendor       AuthenticAMD   family 6  model 6  stepping 3
+  Clock        ~3050 MHz (TSC calibrated against the PIT)
+  Processors   1 reported by ACPI MADT; VADOS schedules on the bootstrap CPU
+  Features     NX SSE2 APIC SMEP SMAP 
+  Protection   NX on, SMEP on, SMAP on, CR0.WP on
+  Virtualised  yes (hypervisor bit set)
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > uptime
+up 0 day(s) 00:00:02.669, 8 tasks, CPU idle 94%, 351 context switches
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > echo Glory to the Empire
+Glory to the Empire
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > mkdir /tmp/itest
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > cd /tmp/itest
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > pwd
+/tmp/itest
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > touch empty.txt
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > echo imperial data > data.txt
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > cat data.txt
+imperial data
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ls
+data.txt                [0mempty.txt               [0m
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > rm empty.txt
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ls
+data.txt                [0m
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > cat /nonexistent
+[91mcat:[0m /nonexistent: no such file or directory
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > history
+    1  help
+    2  about
+    3  version
+    4  meminfo
+    5  cpuinfo
+    6  uptime
+    7  echo Glory to the Empire
+    8  mkdir /tmp/itest
+    9  cd /tmp/itest
+   10  pwd
+   11  touch empty.txt
+   12  echo imperial data > data.txt
+   13  cat data.txt
+   14  ls
+   15  rm empty.txt
+   16  ls
+   17  cat /nonexistent
+   18  history
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ps
+[31m//[0m [97mFLEET OPERATIONS[0m
+  [90mPID   PPID  STATE     TYPE       CPU(ms)       MEM  NAME[0m
+  0     0     READY     kernel        3069        0K  imperial-idle [core][0m
+  1     0     BLOCKED   kernel           0       16K  droid-reaper [core][0m
+  2     0     BLOCKED   kernel           0       16K  audio-relay [core][0m
+  3     0     BLOCKED   kernel           0       16K  net-rx [core][0m
+  5     0     SLEEPING  kernel           0       16K  probe-droid[0m
+  6     0     SLEEPING  kernel           0       16K  sentry-droid[0m
+  7     0     SLEEPING  kernel         278       16K  console-render [core][0m
+  [31m8     0     RUNNING   kernel          42       16K  imperial-shell [core][0m
+  8 tasks | 0 runnable | 699 context switches | 23 preemptions
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > kill 1
+[91mkill:[0m ACCESS DENIED - pid 1 is a core Imperial system task
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > counter 1000 &
+[    3.487] [INFO] PROC: spawned user process 'counter' pid 9 (entry 0x0000000000400000, 20 pages)
+[9] counter dispatched to the background
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > counter[9]: tick 1
+counter[9]: tick 2
+ps
+[31m//[0m [97mFLEET OPERATIONS[0m
+  [90mPID   PPID  STATE     TYPE       CPU(ms)       MEM  NAME[0m
+  0     0     READY     kernel        4613        0K  imperial-idle [core][0m
+  1     0     BLOCKED   kernel           0       16K  droid-reaper [core][0m
+  2     0     BLOCKED   kernel           0       16K  audio-relay [core][0m
+  3     0     BLOCKED   kernel           0       16K  net-rx [core][0m
+  5     0     SLEEPING  kernel           0       16K  probe-droid[0m
+  6     0     SLEEPING  kernel           0       16K  sentry-droid[0m
+  7     0     SLEEPING  kernel         327       16K  console-render [core][0m
+  [31m8     0     RUNNING   kernel          51       16K  imperial-shell [core][0m
+  9     0     SLEEPING  user             4       96K  counter[0m
+  9 tasks | 0 runnable | 951 context switches | 27 preemptions
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > kill 9
+[    5.027] [INFO] PROC: termination order issued for pid 9 (counter)
+Termination order delivered to pid 9.
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ps
+[31m//[0m [97mFLEET OPERATIONS[0m
+  [90mPID   PPID  STATE     TYPE       CPU(ms)       MEM  NAME[0m
+  0     0     READY     kernel        5633        0K  imperial-idle [core][0m
+  1     0     BLOCKED   kernel           0       16K  droid-reaper [core][0m
+  2     0     BLOCKED   kernel           0       16K  audio-relay [core][0m
+  3     0     BLOCKED   kernel           0       16K  net-rx [core][0m
+  5     0     SLEEPING  kernel           0       16K  probe-droid[0m
+  6     0     SLEEPING  kernel           0       16K  sentry-droid[0m
+  7     0     SLEEPING  kernel         348       16K  console-render [core][0m
+  [31m8     0     RUNNING   kernel          56       16K  imperial-shell [core][0m
+  8 tasks | 0 runnable | 1105 context switches | 29 preemptions
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > hello rebel scum
+[    6.118] [INFO] PROC: spawned user process 'hello' pid 10 (entry 0x0000000000400000, 20 pages)
+[31m>>[0m Greetings from user space. This is hello, pid 10 (parent 8).
+   Running in ring 3 since t=6120 ms. Arguments: [rebel] [scum]
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > faultkern
+[    6.166] [INFO] PROC: spawned user process 'faultkern' pid 11 (entry 0x0000000000400000, 20 pages)
+faultkern: attempting to read kernel memory at 0xffffffff80000000 ...
+
+[91m[IMPERIAL SECURITY][0m process 'faultkern' (pid 11) terminated: Page Fault at rip 0x00000000004015bb accessing 0xffffffff80000000 (read protection violation)
+[    6.166] [WARN] ALERT PROCESS TERMINATED: faultkern (pid 11): Page Fault accessing 0xffffffff80000000 (read protection violation)
+[33m[faultkern exited with status 142][0m
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > echo still alive
+still alive
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > sysinfo
+[    6.271] [INFO] PROC: spawned user process 'sysinfo' pid 12 (entry 0x0000000000400000, 20 pages)
+VADOS 0.9.0 (Galactic Empire - Dark Side Edition) x86_64
+Date      : 2026-12-12 13:08:01
+Uptime    : 6272 ms
+Memory    : 520388 KiB total, 514324 KiB free, kernel heap 4688 KiB in use
+Processes :
+  PID  PPID STATE    TYPE   NAME
+  0    0    READY    kernel imperial-idle
+  1    0    BLOCKED  kernel droid-reaper
+  2    0    BLOCKED  kernel audio-relay
+  3    0    BLOCKED  kernel net-rx
+  5    0    SLEEPING kernel probe-droid
+  6    0    SLEEPING kernel sentry-droid
+  7    0    SLEEPING kernel console-render
+  8    0    BLOCKED  kernel imperial-shell
+  12   8    RUNNING  user   sysinfo
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ifconfig
+[31m//[0m [97mGALACTIC NETWORK[0m
+  [97meth0[0m  driver rtl8139  link [32mUP[0m
+    hwaddr  52:54:00:12:34:56
+    inet    10.0.2.15  netmask 255.255.255.0
+    gateway 10.0.2.2  dns 10.0.2.3  lease 86400s (DHCP)
+    RX 2 packets, 1180 bytes, 0 dropped
+    TX 2 packets, 610 bytes, 0 errors
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ping 10.0.2.2 3
+PING 10.0.2.2 (10.0.2.2): 32 data bytes
+reply from 10.0.2.2: seq=1 time=0.187 ms
+reply from 10.0.2.2: seq=2 time=0.096 ms
+reply from 10.0.2.2: seq=3 time=0.053 ms
+--- 10.0.2.2: 3 transmitted, 3 received, 0% loss, rtt min/avg/max 0.053/0.112/0.187 ms
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > dns example.com
+example.com has address 104.20.23.154
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > http example.com
+Connecting to example.com (172.66.147.243) port 80...
+HTTP/1.1 200 OK
+Date: Sat, 12 Dec 2026 13:08:03 GMT
+Content-Type: text/html; charset=utf-8
+Connection: close
+Server: cloudflare
+Last-Modified: Thu, 10 Dec 2026 21:00:20 GMT
+Allow: GET, HEAD
+Accept-Ranges: bytes
+Age: 9
+cf-cache-status: HIT
+CF-RAY: a68cf4a45b473f4d-SIN
+alt-svc: h3=":443"; ma=86400
+
+<!doctype html><html lang=en><head><meta charset=utf-8><link rel=icon href=data:,><meta name=viewport content="width=device-width,initial-scale=1"><title>Example Domain</title><style>html{color-scheme:light dark;background:light-dark(#eee,#222)}body{font:16px/1.6 system-ui,sans-serif;max-width:26em;margin:auto;padding:25vh 2em 2em;text-align:center}</style></head><body><p>This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.</p><script src=/s.js></script></body></html>
+
+--- 888 bytes received
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > echo persist-1797080884 > /disk/PERSIST.TXT
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > sync
+All archives synchronised to storage.
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > cat /disk/PERSIST.TXT
+persist-1797080884
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > 

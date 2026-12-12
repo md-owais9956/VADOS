@@ -1,0 +1,186 @@
+
+
+VADOS IMPERIAL SYSTEM
+GALACTIC EMPIRE COMPUTER DIVISION
+
+[    0.000] [ OK ] BOOTLOADER INITIALIZED: Limine 9.6.7, firmware BIOS, base revision 3 accepted
+[    0.000] [ OK ] KERNEL LOADED: VADOS 0.9.0 "Executor" at virt 0xffffffff80000000 phys 0x000000001fd80000 (620 KiB)
+[    0.000] [INFO] Kernel command line: console selftest
+[    0.000] [ OK ] FRAMEBUFFER INITIALIZED: 1280x800, 32 bpp, pitch 5120
+[    0.000] [ OK ] SERIAL LOGGING ONLINE: COM1 115200 8N1 (loopback self-test passed)
+[    0.000] [ OK ] PMM: 508 MiB usable in 17 regions, bitmap allocator online
+[    0.000] [ OK ] GDT loaded: kernel/user segments and TSS (3 IST stacks) active
+[    0.000] [ OK ] IDT loaded: 256 vectors, syscall gate 0x80 (DPL3), IST for #DF/NMI/#MC
+[    0.000] [ OK ] PIC remapped to vectors 32-47; interrupt dispatcher online
+[    0.000] [ OK ] CPU: QEMU TCG CPU version 2.5+ (AuthenticAMD) family 6 model 6
+[    0.000] [INFO] CPU: NX=on SMEP=on SMAP=on APIC=yes hypervisor=yes
+[    0.000] [ OK ] VMM: kernel page tables active (PML4 at 0x0000000000056000, W^X kernel image, NX direct map)
+[    0.000] [ OK ] HEAP: slab allocator ready (8 size classes, 16-2048 bytes) + page allocator
+[    0.000] [ OK ] CONSOLE: Imperial terminal online (157x41 characters, tty0 mirrored to COM1)
+[    0.000] [ OK ] SCHED: round-robin scheduler initialised (10 ms time slice)
+[    0.000] [ OK ] TIMER: PIT channel 0 at 1000 Hz (divisor 1193) on IRQ 0
+[    0.052] [INFO] CPU: TSC runs at ~3070 MHz
+[    0.054] [ OK ] KEYBOARD: PS/2 keyboard online (scan code set 1, IRQ 1)
+[    0.057] [ OK ] MOUSE: PS/2 mouse online (IRQ 12)
+[    0.059] [ OK ] ACPI: revision 0 tables (OEM 'BOCHS '), 1 CPU(s) in MADT, S5 available
+[    0.062] [ OK ] ARCHIVES: mounted ramfs filesystem at /
+[    0.065] [ OK ] ARCHIVES: mounted devfs filesystem at /dev
+[    0.066] [INFO] INITRD: module /boot/initrd.tar (634880 bytes)
+[    0.072] [ OK ] INITRD: unpacked 17 files and 4 directories into /
+[    0.075] [ OK ] PCI: 6 device(s) enumerated
+[    0.077] [INFO] PCI: 00:00.0 8086:1237 Host bridge (Intel)
+[    0.080] [INFO] PCI: 00:01.0 8086:7000 ISA bridge (Intel)
+[    0.083] [INFO] PCI: 00:01.1 8086:7010 IDE controller (Intel)
+[    0.086] [INFO] PCI: 00:01.3 8086:7113 System bridge (Intel)
+[    0.087] [INFO] PCI: 00:02.0 1234:1111 VGA display controller (QEMU/Bochs)
+[    0.089] [INFO] PCI: 00:03.0 10ec:8139 Ethernet controller (Realtek)
+[    0.091] [ OK ] ATA: hda 'QEMU HARDDISK' 64 MiB (LBA48, PIO)
+[    0.453] [ OK ] ARCHIVES: mounted fat32 filesystem at /disk
+[    0.456] [ OK ] FAT32: volume 'VADOSDATA' on hda: 129022 clusters of 512 bytes, 129018 free (62 MiB)
+[    0.458] [ OK ] AUDIO: PC speaker driver ready (sound effects disabled by default)
+[    0.461] [INFO] RTL8139 at I/O 0xc000 IRQ 11
+[    0.463] [ OK ] NETWORK INTERFACE eth0 ONLINE (rtl8139, MAC 52:54:00:12:34:56)
+[    0.465] [INFO] DROID: probe-droid activated (pid 5)
+[    0.468] [INFO] DROID: sentry-droid activated (pid 6)
+[    0.471] [ OK ] WELCOME TO THE DARK SIDE.
+[    0.474] [ OK ] SCHED: multitasking engaged; boot context is now the idle task
+[    0.478] [ OK ] DHCP LEASE ACQUIRED: 10.0.2.15/24 gateway 10.0.2.2 dns 10.0.2.3 (lease 86400s)
+[    0.480] [ OK ] ALERT Galactic Network: Link established: 10.0.2.15
+
+[31m//[0m [97mIMPERIAL DIAGNOSTICS - SELF TEST[0m
+  [32m[PASS][0m PMM      64 distinct, page-aligned frames allocated
+  [32m[PASS][0m PMM      frames are writable through the direct map without overlap
+  [32m[PASS][0m PMM      16-frame contiguous DMA region below 4 GiB
+  [32m[PASS][0m PMM      free frame count restored after release
+  [32m[PASS][0m HEAP     allocations of 1 B .. 64 KiB succeed, 16-byte aligned
+  [32m[PASS][0m HEAP     no overlap between live blocks
+  [32m[PASS][0m HEAP     krealloc preserves contents when growing
+  [32m[PASS][0m HEAP     slab integrity check after 300 alloc/free cycles
+  [32m[PASS][0m HEAP     impossible 4 TiB allocation fails cleanly
+  [32m[PASS][0m HEAP     live object count restored (no leaks)
+  [32m[PASS][0m VMM      kernel pages mapped RW+NX, supervisor-only, aliasing the direct map
+  [32m[PASS][0m VMM      unmapped pages no longer translate
+  [32m[PASS][0m VMM      user address space: private lower half, shared supervisor-only kernel half
+  [32m[PASS][0m VMM      address space teardown frees every page-table frame
+  [32m[PASS][0m SCHED    three kernel threads run concurrently to completion
+  [32m[PASS][0m SCHED    context switches occurred
+  [32m[PASS][0m SCHED    timer preemption of a CPU-bound thread
+  [32m[PASS][0m SYNC     mutex keeps a contended counter consistent (1000)
+  [32m[PASS][0m SYNC     semaphore wait times out
+  [32m[PASS][0m TIMER    sleep(40 ms) wakes on time
+  [32m[PASS][0m VFS      path normalisation (., .., //, absolute and relative)
+  [32m[PASS][0m RAMFS    mkdir
+  [32m[PASS][0m RAMFS    mkdir on existing path -> EEXIST
+  [32m[PASS][0m RAMFS    create + write 5000 bytes
+  [32m[PASS][0m RAMFS    read back identical data
+  [32m[PASS][0m RAMFS    seek + overwrite in the middle of a file
+  [32m[PASS][0m RAMFS    long file name with spaces and mixed case
+  [32m[PASS][0m RAMFS    append grows the file
+  [32m[PASS][0m RAMFS    directory listing shows both files
+  [32m[PASS][0m RAMFS    removing a non-empty directory is refused
+  [32m[PASS][0m RAMFS    delete files
+  [32m[PASS][0m RAMFS    deleted file is gone
+  [32m[PASS][0m RAMFS    remove empty directory
+  [32m[PASS][0m INITRD   /bin/hello unpacked from the initrd
+  [32m[PASS][0m DEVFS    /dev/null is a character device
+  [32m[PASS][0m FAT32    mkdir
+  [32m[PASS][0m FAT32    mkdir on existing path -> EEXIST
+  [32m[PASS][0m FAT32    create + write 5000 bytes
+  [32m[PASS][0m FAT32    read back identical data
+  [32m[PASS][0m FAT32    seek + overwrite in the middle of a file
+  [32m[PASS][0m FAT32    long file name with spaces and mixed case
+  [32m[PASS][0m FAT32    append grows the file
+  [32m[PASS][0m FAT32    directory listing shows both files
+  [32m[PASS][0m FAT32    removing a non-empty directory is refused
+  [32m[PASS][0m FAT32    delete files
+  [32m[PASS][0m FAT32    deleted file is gone
+  [32m[PASS][0m FAT32    remove empty directory
+  [32m[PASS][0m FAT32    all clusters returned to the free pool
+  [32m[PASS][0m FAT32    pre-existing file written by the host is readable
+[    1.217] [INFO] PROC: spawned user process 'hello' pid 15 (entry 0x0000000000400000, 20 pages)
+[31m>>[0m Greetings from user space. This is hello, pid 15 (parent 8).
+   Running in ring 3 since t=1224 ms. Arguments: (none)
+[    1.334] [INFO] PROC: spawned user process 'hello' pid 16 (entry 0x0000000000400000, 20 pages)
+[31m>>[0m Greetings from user space. This is hello, pid 16 (parent 8).
+   Running in ring 3 since t=1338 ms. Arguments: [selftest]
+  [32m[PASS][0m USER     ring-3 program runs and exits with status 0
+  [32m[PASS][0m SYSCALL  INT 0x80 system calls were dispatched
+[    1.348] [INFO] PROC: spawned user process 'fileio' pid 17 (entry 0x0000000000400000, 20 pages)
+fileio: testing in /tmp
+  [ OK ] create file
+  [ OK ] write 40 bytes
+  [ OK ] stat reports correct size
+  [ OK ] reopen for reading
+  [ OK ] read back identical contents
+  [ OK ] lseek + partial read
+  [ OK ] append
+  [ OK ] size grew after append
+  [ OK ] mkdir
+  [ OK ] directory exists
+  [ OK ] remove directory
+  [ OK ] delete file
+  [ OK ] file is gone
+  [ OK ] missing path -> ENOENT
+fileio: PASSED (0 failures)
+  [32m[PASS][0m SYSCALL  file I/O system calls from ring 3
+[    1.417] [INFO] PROC: spawned user process 'badptr' pid 18 (entry 0x0000000000400000, 20 pages)
+badptr: validating kernel pointer checks
+  [ OK ] write() from kernel address -> -14
+  [ OK ] stat() into kernel address -> -14
+  [ OK ] open() with kernel path pointer -> -14
+  [ OK ] write() from unmapped page -> -14
+  [ OK ] meminfo() into unmapped page -> -14
+  [ OK ] meminfo() into read-only text -> -14
+  [ OK ] kill(0) of a kernel thread -> -1
+badptr: PASSED
+  [32m[PASS][0m SECURITY kernel/unmapped pointers rejected with EFAULT; kill of a kernel thread -> EPERM
+[    1.454] [INFO] PROC: spawned user process 'faultkern' pid 19 (entry 0x0000000000400000, 20 pages)
+faultkern: attempting to read kernel memory at 0xffffffff80000000 ...
+
+[91m[IMPERIAL SECURITY][0m process 'faultkern' (pid 19) terminated: Page Fault at rip 0x00000000004015bb accessing 0xffffffff80000000 (read protection violation)
+[    1.456] [WARN] ALERT PROCESS TERMINATED: faultkern (pid 19): Page Fault accessing 0xffffffff80000000 (read protection violation)
+  [32m[PASS][0m SECURITY ring 3 read of kernel memory -> #PF, task killed
+[    1.463] [INFO] PROC: spawned user process 'privop' pid 20 (entry 0x0000000000400000, 20 pages)
+privop: executing privileged operation 'cli' in ring 3 ...
+
+[91m[IMPERIAL SECURITY][0m process 'privop' (pid 20) terminated: General Protection Fault at rip 0x0000000000401612
+[    1.476] [WARN] ALERT PROCESS TERMINATED: privop (pid 20): General Protection Fault
+  [32m[PASS][0m SECURITY ring 3 CLI -> #GP, task killed
+[    1.483] [INFO] PROC: spawned user process 'privop' pid 21 (entry 0x0000000000400000, 20 pages)
+privop: executing privileged operation 'io' in ring 3 ...
+
+[91m[IMPERIAL SECURITY][0m process 'privop' (pid 21) terminated: General Protection Fault at rip 0x00000000004015f8
+[    1.487] [WARN] ALERT PROCESS TERMINATED: privop (pid 21): General Protection Fault
+  [32m[PASS][0m SECURITY ring 3 port I/O -> #GP, task killed
+[    1.492] [INFO] PROC: spawned user process 'memtest' pid 22 (entry 0x0000000000400000, 20 pages)
+memtest: allocating 512 KiB in 16 KiB blocks
+memtest: PASSED (512 KiB verified, system free 513872 KiB)
+  [32m[PASS][0m USER     sbrk/malloc heap growth (512 KiB)
+[    1.512] [INFO] PROC: spawned user process 'spawner' pid 23 (entry 0x0000000000400000, 20 pages)
+spawner[23]: launching /bin/hello
+[    1.519] [INFO] PROC: spawned user process 'hello' pid 24 (entry 0x0000000000400000, 20 pages)
+[31m>>[0m Greetings from user space. This is hello, pid 24 (parent 23).
+   Running in ring 3 since t=1522 ms. Arguments: [from] [spawner]
+spawner: child 24 exited with status 0 (waitpid returned 24)
+[    1.529] [INFO] PROC: spawned user process 'faultkern' pid 25 (entry 0x0000000000400000, 20 pages)
+faultkern: attempting to read kernel memory at 0xffffffff80000000 ...
+
+[91m[IMPERIAL SECURITY][0m process 'faultkern' (pid 25) terminated: Page Fault at rip 0x00000000004015bb accessing 0xffffffff80000000 (read protection violation)
+[    1.535] [WARN] ALERT PROCESS TERMINATED: faultkern (pid 25): Page Fault accessing 0xffffffff80000000 (read protection violation)
+spawner: faulting child 25 was terminated with status 142; spawner survives
+  [32m[PASS][0m USER     user process spawns and waits for children
+[    1.563] [INFO] PROC: spawned user process 'isolate' pid 26 (entry 0x0000000000400000, 21 pages)
+[    1.565] [INFO] PROC: spawned user process 'isolate' pid 27 (entry 0x0000000000400000, 21 pages)
+isolate[26]: wrote signature 510000001a at 0x0000000000403020
+isolate[27]: wrote signature 510000001b at 0x0000000000403020
+isolate[26]: memory intact after 4 rounds - PASSED
+isolate[27]: memory intact after 4 rounds - PASSED
+  [32m[PASS][0m ISOLATE  concurrent processes keep private memory at the same address
+  [32m[PASS][0m USER     missing executable -> ENOENT
+  [32m[PASS][0m USER     12 user processes torn down, frame delta 0 pages (limit 64)
+  [32m[PASS][0m NET      ARP resolves the gateway
+  [32m[PASS][0m NET      ICMP echo to the gateway answered
+  [32m[PASS][0m NET      DNS (UDP) resolves example.com
+
+SELFTEST SUMMARY: 64 passed, 0 failed (1358 ms)
+[    2.136] [ OK ] SELFTEST: 64 passed, 0 failed

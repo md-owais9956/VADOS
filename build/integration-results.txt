@@ -1,0 +1,50 @@
+[PASS] in-kernel self-test completes and reports a summary
+[PASS] in-kernel self-test: 64 checks passed, 0 failed (QEMU exit 33)
+[PASS] boots to the Imperial shell prompt
+[PASS] boot log reports successful initialisation
+[PASS] no kernel panic during boot
+[PASS] help lists command categories
+[PASS] about
+[PASS] version
+[PASS] meminfo reports memory
+[PASS] cpuinfo reports the CPU
+[PASS] uptime
+[PASS] echo
+[PASS] mkdir + cd + pwd
+[PASS] write with > and cat
+[PASS] ls shows created files
+[PASS] rm deletes a file
+[PASS] cat of a missing file reports an error
+[PASS] history records commands
+[PASS] ps lists tasks
+[PASS] kill refuses to terminate a protected core task
+[PASS] background user process can be killed
+[PASS] ring-3 program runs from /bin with arguments
+[PASS] kernel-memory access from ring 3 kills only the offender
+[PASS] shell survives a crashing user program
+[PASS] sysinfo (syscalls from user space)
+[PASS] ifconfig shows the DHCP address
+[PASS] ping the gateway (ICMP)
+[PASS] DNS lookup over UDP
+[PASS] HTTP GET over the TCP client
+[PASS] write a file to the FAT32 disk
+[PASS] shutdown powers off the machine (ACPI S5)
+[PASS] file written by VADOS is readable by host mtools
+[PASS] fsck.fat finds no filesystem errors
+[PASS] file persists across power cycles
+[PASS] reboot restarts the system
+[PASS] desktop image boots
+[PASS] desktop starts with Terminal and Core Monitor
+[PASS] keyboard input reaches the GUI terminal's shell
+[PASS] Ctrl+Esc opens the launcher
+[PASS] launcher keyboard navigation opens Fleet Operations
+[PASS] Alt+F4 closes the focused window
+[PASS] PS/2 mouse moves the pointer
+[PASS] double-click on a desktop icon opens Imperial Archives
+[PASS] dragging the title bar moves a window
+[PASS] launcher opens System Configuration
+[PASS] Vader Mode toggles the theme
+[PASS] settings are saved to /disk/VADOS.CFG
+[PASS] all application windows open from the launcher
+[PASS] no kernel errors logged while using the desktop
+SUMMARY: 49 passed, 0 failed, 0 skipped

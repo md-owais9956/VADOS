@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VADOS emblem: original geometric artwork (hexagonal frame, upward wedge,
+     visor slit, command bar). Same geometry as gui/themes/logo.c (r = 100).
+     Not derived from any Star Wars insignia. License: MIT, as the project. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" width="240" height="300">
+  <rect width="240" height="300" fill="#090B10"/>
+  <polygon points="120,20 206.6,70 206.6,170 120,220 33.4,170 33.4,70" fill="#E32636"/>
+  <polygon points="120,32 196.2,76 196.2,164 120,208 43.8,164 43.8,76" fill="#090B10"/>
+  <polygon points="120,40 189.3,80 189.3,160 120,200 50.7,160 50.7,80" fill="#8C929E"/>
+  <polygon points="120,42 187.5,81 187.5,159 120,198 52.5,159 52.5,81" fill="#090B10"/>
+  <polygon points="120,62 164,150 120,136 76,150" fill="#8C929E"/>
+  <rect x="116.5" y="78" width="7" height="58" fill="#E32636"/>
+  <rect x="76" y="162" width="89" height="8" fill="#E32636"/>
+  <rect x="60" y="162" width="10" height="8" fill="#8C929E"/>
+  <rect x="171" y="162" width="10" height="8" fill="#8C929E"/>
+  <text x="120" y="268" fill="#E8E8E8" font-family="monospace" font-size="34" font-weight="bold"
+        text-anchor="middle" letter-spacing="10">VADOS</text>
+</svg>

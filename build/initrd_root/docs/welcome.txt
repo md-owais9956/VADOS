@@ -1,0 +1,17 @@
+WELCOME TO VADOS
+================
+
+VADOS is an independent, Star Wars-inspired hobby operating system written
+from scratch for x86_64: its own kernel, memory manager, scheduler,
+filesystems, drivers, network stack, shell and graphical desktop.
+
+Try these commands in the Imperial Terminal:
+  help          list every command
+  sysinfo       run a ring-3 program that reports system state via syscalls
+  ls /bin       user programs shipped in the initrd
+  meminfo       Imperial Core Monitor statistics
+  ps            Fleet Operations process table
+  ping 10.0.2.2 Galactic Network diagnostics
+  gui           start the Imperial Command Center desktop
+
+VADOS is a fan project and is not affiliated with or endorsed by Lucasfilm.

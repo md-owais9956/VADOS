@@ -1,0 +1,105 @@
+
+
+VADOS IMPERIAL SYSTEM
+GALACTIC EMPIRE COMPUTER DIVISION
+
+[    0.000] [ OK ] BOOTLOADER INITIALIZED: Limine 9.6.7, firmware BIOS, base revision 3 accepted
+[    0.000] [ OK ] KERNEL LOADED: VADOS 0.9.0 "Executor" at virt 0xffffffff80000000 phys 0x000000001fd90000 (620 KiB)
+[    0.000] [ OK ] FRAMEBUFFER INITIALIZED: 1280x800, 32 bpp, pitch 5120
+[    0.000] [ OK ] SERIAL LOGGING ONLINE: COM1 115200 8N1 (loopback self-test passed)
+[    0.000] [ OK ] PMM: 508 MiB usable in 17 regions, bitmap allocator online
+[    0.000] [ OK ] GDT loaded: kernel/user segments and TSS (3 IST stacks) active
+[    0.000] [ OK ] IDT loaded: 256 vectors, syscall gate 0x80 (DPL3), IST for #DF/NMI/#MC
+[    0.000] [ OK ] PIC remapped to vectors 32-47; interrupt dispatcher online
+[    0.000] [ OK ] CPU: QEMU TCG CPU version 2.5+ (AuthenticAMD) family 6 model 6
+[    0.000] [INFO] CPU: NX=on SMEP=on SMAP=on APIC=yes hypervisor=yes
+[    0.000] [ OK ] VMM: kernel page tables active (PML4 at 0x0000000000056000, W^X kernel image, NX direct map)
+[    0.000] [ OK ] HEAP: slab allocator ready (8 size classes, 16-2048 bytes) + page allocator
+[    0.000] [ OK ] CONSOLE: Imperial terminal online (157x41 characters, tty0 mirrored to COM1)
+[    0.000] [ OK ] SCHED: round-robin scheduler initialised (10 ms time slice)
+[    0.000] [ OK ] TIMER: PIT channel 0 at 1000 Hz (divisor 1193) on IRQ 0
+[    0.052] [INFO] CPU: TSC runs at ~3092 MHz
+[    0.054] [ OK ] KEYBOARD: PS/2 keyboard online (scan code set 1, IRQ 1)
+[    0.055] [ OK ] MOUSE: PS/2 mouse online (IRQ 12)
+[    0.057] [ OK ] ACPI: revision 0 tables (OEM 'BOCHS '), 1 CPU(s) in MADT, S5 available
+[    0.058] [ OK ] ARCHIVES: mounted ramfs filesystem at /
+[    0.060] [ OK ] ARCHIVES: mounted devfs filesystem at /dev
+[    0.061] [INFO] INITRD: module /boot/initrd.tar (634880 bytes)
+[    0.065] [ OK ] INITRD: unpacked 17 files and 4 directories into /
+[    0.067] [ OK ] PCI: 6 device(s) enumerated
+[    0.068] [INFO] PCI: 00:00.0 8086:1237 Host bridge (Intel)
+[    0.069] [INFO] PCI: 00:01.0 8086:7000 ISA bridge (Intel)
+[    0.069] [INFO] PCI: 00:01.1 8086:7010 IDE controller (Intel)
+[    0.070] [INFO] PCI: 00:01.3 8086:7113 System bridge (Intel)
+[    0.071] [INFO] PCI: 00:02.0 1234:1111 VGA display controller (QEMU/Bochs)
+[    0.071] [INFO] PCI: 00:03.0 10ec:8139 Ethernet controller (Realtek)
+[    0.072] [ OK ] ATA: hda 'QEMU HARDDISK' 64 MiB (LBA48, PIO)
+[    0.394] [ OK ] ARCHIVES: mounted fat32 filesystem at /disk
+[    0.395] [ OK ] FAT32: volume 'VADOSDATA' on hda: 129022 clusters of 512 bytes, 129017 free (62 MiB)
+[    0.396] [ OK ] AUDIO: PC speaker driver ready (sound effects disabled by default)
+[    0.397] [INFO] RTL8139 at I/O 0xc000 IRQ 11
+[    0.398] [ OK ] NETWORK INTERFACE eth0 ONLINE (rtl8139, MAC 52:54:00:12:34:56)
+[    0.399] [INFO] DROID: probe-droid activated (pid 5)
+[    0.399] [INFO] DROID: sentry-droid activated (pid 6)
+[    0.400] [ OK ] WELCOME TO THE DARK SIDE.
+[    0.401] [ OK ] SCHED: multitasking engaged; boot context is now the idle task
+
+[31m  ==============================================================[0m
+[97m   VADOS IMPERIAL COMMAND INTERFACE[0m   [90m//[0m  tty0
+[31m  ==============================================================[0m
+[36mIMPERIAL COMMAND SYSTEM ONLINE.
+All personnel: report anomalies to the Imperial Alerts console.
+[0mType [97mhelp[0m for commands. [31mWELCOME TO THE DARK SIDE.[0m
+
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ca[    0.420] [ OK ] DHCP LEASE ACQUIRED: 10.0.2.15/24 gateway 10.0.2.2 dns 10.0.2.3 (lease 86400s)
+[    0.420] [ OK ] ALERT Galactic Network: Link established: 10.0.2.15
+t /disk/PERSIST.TXT
+persist-1797080884
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > reboot
+Synchronising archives and restarting the Imperial command system...
+[    0.736] [INFO] POWER: reboot requested
+
+
+VADOS IMPERIAL SYSTEM
+GALACTIC EMPIRE COMPUTER DIVISION
+
+[    0.000] [ OK ] BOOTLOADER INITIALIZED: Limine 9.6.7, firmware BIOS, base revision 3 accepted
+[    0.000] [ OK ] KERNEL LOADED: VADOS 0.9.0 "Executor" at virt 0xffffffff80000000 phys 0x000000001fd87000 (620 KiB)
+[    0.000] [INFO] Kernel command line: console
+[    0.000] [ OK ] FRAMEBUFFER INITIALIZED: 1280x800, 32 bpp, pitch 5120
+[    0.000] [ OK ] SERIAL LOGGING ONLINE: COM1 115200 8N1 (loopback self-test passed)
+[    0.000] [ OK ] PMM: 508 MiB usable in 17 regions, bitmap allocator online
+[    0.000] [ OK ] GDT loaded: kernel/user segments and TSS (3 IST stacks) active
+[    0.000] [ OK ] IDT loaded: 256 vectors, syscall gate 0x80 (DPL3), IST for #DF/NMI/#MC
+[    0.000] [ OK ] PIC remapped to vectors 32-47; interrupt dispatcher online
+[    0.000] [ OK ] CPU: QEMU TCG CPU version 2.5+ (AuthenticAMD) family 6 model 6
+[    0.000] [INFO] CPU: NX=on SMEP=on SMAP=on APIC=yes hypervisor=yes
+[    0.000] [ OK ] VMM: kernel page tables active (PML4 at 0x0000000000056000, W^X kernel image, NX direct map)
+[    0.000] [ OK ] HEAP: slab allocator ready (8 size classes, 16-2048 bytes) + page allocator
+[    0.000] [ OK ] CONSOLE: Imperial terminal online (157x41 characters, tty0 mirrored to COM1)
+[    0.000] [ OK ] SCHED: round-robin scheduler initialised (10 ms time slice)
+[    0.000] [ OK ] TIMER: PIT channel 0 at 1000 Hz (divisor 1193) on IRQ 0
+[    0.052] [INFO] CPU: TSC runs at ~3077 MHz
+[    0.053] [ OK ] KEYBOARD: PS/2 keyboard online (scan code set 1, IRQ 1)
+[    0.054] [ OK ] MOUSE: PS/2 mouse online (IRQ 12)
+[    0.055] [ OK ] ACPI: revision 0 tables (OEM 'BOCHS '), 1 CPU(s) in MADT, S5 available
+[    0.056] [ OK ] ARCHIVES: mounted ramfs filesystem at /
+[    0.058] [ OK ] ARCHIVES: mounted devfs filesystem at /dev
+[    0.059] [INFO] INITRD: module /boot/initrd.tar (634880 bytes)
+[    0.063] [ OK ] INITRD: unpacked 17 files and 4 directories into /
+[    0.065] [ OK ] PCI: 6 device(s) enumerated
+[    0.066] [INFO] PCI: 00:00.0 8086:1237 Host bridge (Intel)
+[    0.067] [INFO] PCI: 00:01.0 8086:7000 ISA bridge (Intel)
+[    0.068] [INFO] PCI: 00:01.1 8086:7010 IDE controller (Intel)
+[    0.068] [INFO] PCI: 00:01.3 8086:7113 System bridge (Intel)
+[    0.069] [INFO] PCI: 00:02.0 1234:1111 VGA display controller (QEMU/Bochs)
+[    0.070] [INFO] PCI: 00:03.0 10ec:8139 Ethernet controller (Realtek)
+[    0.071] [ OK ] ATA: hda 'QEMU HARDDISK' 64 MiB (LBA48, PIO)
+[    0.361] [ OK ] ARCHIVES: mounted fat32 filesystem at /disk
+[    0.363] [ OK ] FAT32: volume 'VADOSDATA' on hda: 129022 clusters of 512 bytes, 129017 free (62 MiB)
+[    0.364] [ OK ] AUDIO: PC speaker driver ready (sound effects disabled by default)
+[    0.365] [INFO] RTL8139 at I/O 0xc000 IRQ 11
+[    0.366] [ OK ] NETWORK INTERFACE eth0 ONLINE (rtl8139, MAC 52:54:00:12:34:56)
+[    0.366] [INFO] DROID: probe-droid activated (pid 5)
+[    0.367] [INFO] DROID: sentry-droid activated (pid 6)
+[    0.368] [ OK ] WELCOME TO THE DARK SIDE.

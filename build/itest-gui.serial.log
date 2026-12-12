@@ -1,0 +1,181 @@
+
+
+VADOS IMPERIAL SYSTEM
+GALACTIC EMPIRE COMPUTER DIVISION
+
+[    0.000] [ OK ] BOOTLOADER INITIALIZED: Limine 9.6.7, firmware BIOS, base revision 3 accepted
+[    0.000] [ OK ] KERNEL LOADED: VADOS 0.9.0 "Executor" at virt 0xffffffff80000000 phys 0x000000001fd6c000 (620 KiB)and line: gui
+[    0.000] [ OK ] FRAMEBUFFER INITIALIZED: 1280x800, 32 bpp, pitch 5120
+[    0.000] [ OK ] SERIAL LOGGING ONLINE: COM1 115200 8N1 (loopback self-test passed)
+[    0.000] [ OK ] PMM: 508 MiB usable in 17 regions, bitmap allocator online
+[    0.000] [ OK ] GDT loaded: kernel/user segments and TSS (3 IST stacks) active
+[    0.000] [ OK ] IDT loaded: 256 vectors, syscall gate 0x80 (DPL3), IST for #DF/NMI/#MC
+[    0.000] [ OK ] PIC remapped to vectors 32-47; interrupt dispatcher online
+[    0.000] [ OK ] CPU: QEMU TCG CPU version 2.5+ (AuthenticAMD) family 6 model 6
+[    0.000] [INFO] CPU: NX=on SMEP=on SMAP=on APIC=yes hypervisor=yes
+[    0.000] [ OK ] VMM: kernel page tables active (PML4 at 0x0000000000056000, W^X kernel image, NX direct map)
+[    0.000] [ OK ] HEAP: slab allocator ready (8 size classes, 16-2048 bytes) + page allocator
+[    0.000] [ OK ] CONSOLE: Imperial terminal online (157x41 characters, tty0 mirrored to COM1)
+[    0.000] [ OK ] SCHED: round-robin scheduler initialised (10 ms time slice)
+[    0.000] [ OK ] TIMER: PIT channel 0 at 1000 Hz (divisor 1193) on IRQ 0
+[    0.052] [INFO] CPU: TSC runs at ~3074 MHz
+[    0.053] [ OK ] KEYBOARD: PS/2 keyboard online (scan code set 1, IRQ 1)
+[    0.055] [ OK ] MOUSE: PS/2 mouse online (IRQ 12)
+[    0.058] [ OK ] ACPI: revision 0 tables (OEM 'BOCHS '), 1 CPU(s) in MADT, S5 available
+[    0.061] [ OK ] ARCHIVES: mounted ramfs filesystem at /
+[    0.063] [ OK ] ARCHIVES: mounted devfs filesystem at /dev
+[    0.064] [INFO] INITRD: module /boot/initrd.tar (634880 bytes)
+[    0.068] [ OK ] INITRD: unpacked 17 files and 4 directories into /
+[    0.070] [ OK ] PCI: 6 device(s) enumerated
+[    0.071] [INFO] PCI: 00:00.0 8086:1237 Host bridge (Intel)
+[    0.072] [INFO] PCI: 00:01.0 8086:7000 ISA bridge (Intel)
+[    0.072] [INFO] PCI: 00:01.1 8086:7010 IDE controller (Intel)
+[    0.073] [INFO] PCI: 00:01.3 8086:7113 System bridge (Intel)
+[    0.074] [INFO] PCI: 00:02.0 1234:1111 VGA display controller (QEMU/Bochs)
+[    0.075] [INFO] PCI: 00:03.0 10ec:8139 Ethernet controller (Realtek)
+[    0.076] [ OK ] ATA: hda 'QEMU HARDDISK' 64 MiB (LBA48, PIO)
+[    0.442] [ OK ] ARCHIVES: mounted fat32 filesystem at /disk
+[    0.444] [ OK ] FAT32: volume 'VADOSDATA' on hda: 129022 clusters of 512 bytes, 129018 free (62 MiB)
+[    0.445] [ OK ] AUDIO: PC speaker driver ready (sound effects disabled by default)
+[    0.446] [INFO] RTL8139 at I/O 0xc000 IRQ 11
+[    0.447] [ OK ] NETWORK INTERFACE eth0 ONLINE (rtl8139, MAC 52:54:00:12:34:56)
+[    0.448] [INFO] DROID: probe-droid activated (pid 5)
+[    0.448] [INFO] DROID: sentry-droid activated (pid 6)
+[    0.461] [ OK ] IMPERIAL COMMAND CENTER ONLINE (1280x800, IMPERIAL COMMAND)
+[    0.462] [ OK ] WELCOME TO THE DARK SIDE.
+[    0.462] [ OK ] SCHED: multitasking engaged; boot context is now the idle task
+
+[31m  ==============================================================[0m
+[97m   VADOS IMPERIAL COMMAND INTERFACE[0m   [90m//[0m  tty0
+[31m  ==============================================================[0m
+[36mIMPERIAL COMMAND SYSTEM ONLINE.
+All personnel: report anomalies to the Imperial Alerts console.
+[0mType [97mhelp[0m for commands. [31mWELCOME TO THE DARK SIDE.[0m
+
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > [    0.494] [ OK ] DHCP LEASE ACQUIRED: 10.0.2.15/24 gateway 10.0.2.2 dns 10.0.2.3 (lease 86400s)
+[    0.494] [ OK ] ALERT Galactic Network: Link established: 10.0.2.15
+gui windows
+Command Center visible, theme IMPERIAL COMMAND, 2 window(s), launcher closed, pointer 640,400
+  #2 IMPERIAL TERMINAL             780x460  at  222,138  [focused]
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > ls /tmp
+.keep                   [0m[31mfromgui/                [0m
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 2 window(s), launcher open, pointer 640,400
+  #2 IMPERIAL TERMINAL             780x460  at  222,138  [focused]
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 3 window(s), launcher closed, pointer 640,400
+  #3 FLEET OPERATIONS              720x520  at  280,132  [focused]
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 2 window(s), launcher closed, pointer 640,400
+  #2 IMPERIAL TERMINAL             780x460  at  222,138  [focused]
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 2 window(s), launcher closed, pointer 640,400
+  #2 IMPERIAL TERMINAL             780x460  at  222,138  [focused]
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 2 window(s), launcher closed, pointer 60,202
+  #2 IMPERIAL TERMINAL             780x460  at  222,138  [focused]
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 2 window(s), launcher closed, pointer 60,202
+  #2 IMPERIAL TERMINAL             780x460  at  222,138  [focused]
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 3 window(s), launcher closed, pointer 60,202
+  #4 IMPERIAL ARCHIVES             700x500  at  318,166  [focused]
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 3 window(s), launcher closed, pointer 60,202
+  #4 IMPERIAL ARCHIVES             700x500  at  318,166  [focused]
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 3 window(s), launcher closed, pointer 438,152
+  #4 IMPERIAL ARCHIVES             700x500  at  318,166  [focused]
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 3 window(s), launcher closed, pointer 338,212
+  #4 IMPERIAL ARCHIVES             700x500  at  218,226  [focused]
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 4 window(s), launcher closed, pointer 338,212
+  #5 SYSTEM CONFIGURATION          620x500  at  386,190  [focused]
+  #4 IMPERIAL ARCHIVES             700x500  at  218,226 
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme VADER MODE, 4 window(s), launcher closed, pointer 338,212
+  #5 SYSTEM CONFIGURATION          620x500  at  386,190  [focused]
+  #4 IMPERIAL ARCHIVES             700x500  at  218,226 
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > cat /disk/VADOS.CFG
+# VADOS Imperial Command Center settings
+vader=1
+animations=1
+sound=0
+mouse_speed=100
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > gui windows
+Command Center visible, theme IMPERIAL COMMAND, 8 window(s), launcher closed, pointer 338,212
+  #9 TEXT EDITOR - untitled        760x520  at  288,156  [focused]
+  #8 DROID CONTROL                 680x292  at  300,246 
+  #7 IMPERIAL ALERTS               760x480  at  232,128 
+  #6 GALACTIC NETWORK              720x520  at  224,84  
+  #1 IMPERIAL CORE MONITOR         780x380  at  194,154 
+  #5 SYSTEM CONFIGURATION          620x500  at  386,190 
+  #4 IMPERIAL ARCHIVES             700x500  at  218,226 
+  #2 IMPERIAL TERMINAL             780x460  at  222,138 
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > dmesg
+[90m[    0.000][0m [31m OK [0m BOOTLOADER INITIALIZED: Limine 9.6.7, firmware BIOS, base revision 3 accepted
+[90m[    0.000][0m [31m OK [0m KERNEL LOADED: VADOS 0.9.0 "Executor" at virt 0xffffffff80000000 phys 0x000000001fd6c000 (620 KiB)
+[90m[    0.000][0m [36mINFO[0m Kernel command line: gui
+[90m[    0.000][0m [31m OK [0m FRAMEBUFFER INITIALIZED: 1280x800, 32 bpp, pitch 5120
+[90m[    0.000][0m [31m OK [0m SERIAL LOGGING ONLINE: COM1 115200 8N1 (loopback self-test passed)
+[90m[    0.000][0m [31m OK [0m PMM: 508 MiB usable in 17 regions, bitmap allocator online
+[90m[    0.000][0m [31m OK [0m GDT loaded: kernel/user segments and TSS (3 IST stacks) active
+[90m[    0.000][0m [31m OK [0m IDT loaded: 256 vectors, syscall gate 0x80 (DPL3), IST for #DF/NMI/#MC
+[90m[    0.000][0m [31m OK [0m PIC remapped to vectors 32-47; interrupt dispatcher online
+[90m[    0.000][0m [31m OK [0m CPU: QEMU TCG CPU version 2.5+ (AuthenticAMD) family 6 model 6
+[90m[    0.000][0m [36mINFO[0m CPU: NX=on SMEP=on SMAP=on APIC=yes hypervisor=yes
+[90m[    0.000][0m [31m OK [0m VMM: kernel page tables active (PML4 at 0x0000000000056000, W^X kernel image, NX direct map)
+[90m[    0.000][0m [31m OK [0m HEAP: slab allocator ready (8 size classes, 16-2048 bytes) + page allocator
+[90m[    0.000][0m [31m OK [0m CONSOLE: Imperial terminal online (157x41 characters, tty0 mirrored to COM1)
+[90m[    0.000][0m [31m OK [0m SCHED: round-robin scheduler initialised (10 ms time slice)
+[90m[    0.000][0m [31m OK [0m TIMER: PIT channel 0 at 1000 Hz (divisor 1193) on IRQ 0
+[90m[    0.052][0m [36mINFO[0m CPU: TSC runs at ~3074 MHz
+[90m[    0.053][0m [31m OK [0m KEYBOARD: PS/2 keyboard online (scan code set 1, IRQ 1)
+[90m[    0.055][0m [31m OK [0m MOUSE: PS/2 mouse online (IRQ 12)
+[90m[    0.058][0m [31m OK [0m ACPI: revision 0 tables (OEM 'BOCHS '), 1 CPU(s) in MADT, S5 available
+[90m[    0.061][0m [31m OK [0m ARCHIVES: mounted ramfs filesystem at /
+[90m[    0.063][0m [31m OK [0m ARCHIVES: mounted devfs filesystem at /dev
+[90m[    0.064][0m [36mINFO[0m INITRD: module /boot/initrd.tar (634880 bytes)
+[90m[    0.068][0m [31m OK [0m INITRD: unpacked 17 files and 4 directories into /
+[90m[    0.070][0m [31m OK [0m PCI: 6 device(s) enumerated
+[90m[    0.071][0m [36mINFO[0m PCI: 00:00.0 8086:1237 Host bridge (Intel)
+[90m[    0.072][0m [36mINFO[0m PCI: 00:01.0 8086:7000 ISA bridge (Intel)
+[90m[    0.072][0m [36mINFO[0m PCI: 00:01.1 8086:7010 IDE controller (Intel)
+[90m[    0.073][0m [36mINFO[0m PCI: 00:01.3 8086:7113 System bridge (Intel)
+[90m[    0.074][0m [36mINFO[0m PCI: 00:02.0 1234:1111 VGA display controller (QEMU/Bochs)
+[90m[    0.075][0m [36mINFO[0m PCI: 00:03.0 10ec:8139 Ethernet controller (Realtek)
+[90m[    0.076][0m [31m OK [0m ATA: hda 'QEMU HARDDISK' 64 MiB (LBA48, PIO)
+[90m[    0.442][0m [31m OK [0m ARCHIVES: mounted fat32 filesystem at /disk
+[90m[    0.444][0m [31m OK [0m FAT32: volume 'VADOSDATA' on hda: 129022 clusters of 512 bytes, 129018 free (62 MiB)
+[90m[    0.445][0m [31m OK [0m AUDIO: PC speaker driver ready (sound effects disabled by default)
+[90m[    0.446][0m [36mINFO[0m RTL8139 at I/O 0xc000 IRQ 11
+[90m[    0.447][0m [31m OK [0m NETWORK INTERFACE eth0 ONLINE (rtl8139, MAC 52:54:00:12:34:56)
+[90m[    0.448][0m [36mINFO[0m DROID: probe-droid activated (pid 5)
+[90m[    0.448][0m [36mINFO[0m DROID: sentry-droid activated (pid 6)
+[90m[    0.461][0m [31m OK [0m IMPERIAL COMMAND CENTER ONLINE (1280x800, IMPERIAL COMMAND)
+[90m[    0.462][0m [31m OK [0m WELCOME TO THE DARK SIDE.
+[90m[    0.462][0m [31m OK [0m SCHED: multitasking engaged; boot context is now the idle task
+[90m[    0.494][0m [31m OK [0m DHCP LEASE ACQUIRED: 10.0.2.15/24 gateway 10.0.2.2 dns 10.0.2.3 (lease 86400s)
+[90m[    0.494][0m [31m OK [0m ALERT Galactic Network: Link established: 10.0.2.15
+[31m[[97mIMPERIAL[31m@[97mVADOS[31m][0m > 
